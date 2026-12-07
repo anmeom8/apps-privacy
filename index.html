@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -6,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index,follow">
   <title>Política de Privacidad | Apps</title>
-  <meta name="description" content="Política de privacidad de Conceptum, En Español, Rápido y Curioso, Music Brain, Sombras y Window Rider">
+  <meta name="description" content="Política de privacidad de Conceptum, Rápido y Curioso, Music Brain, Sombras, Window Rider y StereoMuse">
   <style>
     :root{
       --bg:#f7f8fb;
@@ -64,6 +63,16 @@
       padding:6px 12px;
     }
     a{color:var(--accent)}
+    [hidden]{display:none!important}
+    .language-switch{display:flex;justify-content:flex-end;gap:8px;margin:0 0 12px}
+    .language-switch button{
+      font:inherit;line-height:1.2;padding:8px 14px;border:1px solid var(--line);
+      border-radius:999px;background:var(--card);color:var(--text);cursor:pointer
+    }
+    .language-switch button[aria-pressed="true"]{
+      border-color:var(--accent);background:var(--soft);color:#163d8b;font-weight:650
+    }
+    .language-switch button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
     footer{
       color:var(--muted);
       font-size:.92rem;
@@ -78,10 +87,14 @@
 </head>
 <body>
   <main>
-    <section class="card">
+    <div class="language-switch" role="group" aria-label="Idioma / Language" id="language-switch" hidden>
+      <button type="button" lang="es" id="lang-es" aria-pressed="true">Español</button>
+      <button type="button" lang="en" id="lang-en" aria-pressed="false">English</button>
+    </div>
+    <section class="card" id="policy-es" lang="es">
       <h1>Política de Privacidad</h1>
       <p class="meta">
-        Última actualización: 8 de noviembre de 2026
+        Última actualización: 7 de diciembre de 2026
       </p>
 
       <p>
@@ -100,7 +113,7 @@
       <ul class="apps"
           aria-label="Aplicaciones cubiertas">
         <li>Conceptum</li>
-        <li>En Español</li>
+        <li>StereoMuse</li>
         <li>Rápido y Curioso</li>
         <li>Music Brain</li>
         <li>Sombras</li>
@@ -140,6 +153,16 @@
         servicio publicitario utilizado.
       </p>
 
+      <p>
+        <strong>StereoMuse:</strong> el usuario elige la carpeta de música
+        mediante el selector de Android. StereoMuse accede a los archivos
+        de música de esa carpeta para mostrar la biblioteca y reproducirlos.
+        Para estas funciones lee los metadatos incluidos en los archivos,
+        como el título, el artista, el álbum y la carátula, cuando están
+        disponibles. Los archivos de música y esos metadatos se procesan
+        en el dispositivo para organizar y reproducir la biblioteca.
+      </p>
+
       <h2>2. Finalidad del tratamiento</h2>
       <p>
         La información puede utilizarse para:
@@ -158,12 +181,17 @@
 
       <h2>3. Publicidad y terceros</h2>
       <p>
-        Las aplicaciones pueden incorporar
-        Google AdMob como plataforma publicitaria.
-        Cuando se utiliza este servicio,
-        Google puede procesar y recibir información
-        del dispositivo y de las interacciones
-        publicitarias.
+        <strong>Window Rider utiliza Google AdMob</strong> para mostrar
+        anuncios recompensados opcionales que permiten continuar una
+        partida. Cuando se utiliza este servicio, Google puede recibir
+        y tratar información del dispositivo y de las interacciones
+        publicitarias, como se indica en el apartado 1.
+      </p>
+      <p>
+        <strong>StereoMuse no muestra anuncios en su versión actual.</strong>
+        Las referencias a AdMob de esta política no se aplican a StereoMuse.
+        Otras aplicaciones comprendidas en esta política pueden incorporar
+        publicidad según la versión.
       </p>
       <p>
         Google trata estos datos conforme a sus
@@ -296,6 +324,12 @@
         los mecanismos correspondientes de Android.
       </p>
 
+      <p>
+        <strong>StereoMuse</strong> necesita que el usuario seleccione
+        la carpeta de su biblioteca musical. Para leerla no solicita
+        acceso general a todos los archivos del dispositivo.
+      </p>
+
       <h2>10. Seguridad</h2>
       <p>
         Se procura limitar el tratamiento de datos
@@ -343,11 +377,136 @@
       </p>
     </section>
 
-    <footer>
+    <section class="card" id="policy-en" lang="en" hidden>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Last updated: December 7, 2026</p>
+      <p>This Privacy Policy describes how user information is handled in apps developed by anmeom8.</p>
+      <p>The apps may store information locally to provide their features. Some versions may include advertising to fund development and maintenance.</p>
+      <ul class="apps" aria-label="Apps covered">
+        <li>Conceptum</li>
+        <li>StereoMuse</li>
+        <li>Rápido y Curioso</li>
+        <li>Music Brain</li>
+        <li>Sombras</li>
+        <li>Window Rider</li>
+      </ul>
+      <div class="notice">The practices described may vary by app version and integrated services. Advertising providers process data only when their services are integrated and active.</div>
+
+      <h2>1. Information collected</h2>
+      <p>The apps do not require users to create an account or provide their name, email address, or phone number to use their main features.</p>
+      <p>When an app includes advertising services, the providers may automatically collect information such as:</p>
+      <ul>
+        <li>IP address and approximate location.</li>
+        <li>Device and advertising identifiers.</li>
+        <li>Interactions with ads and the app.</li>
+        <li>Diagnostic and performance data.</li>
+        <li>Information needed to detect fraud.</li>
+      </ul>
+      <p>The specific data processed depends on the configuration, version, and provider of the advertising service.</p>
+      <p><strong>StereoMuse:</strong> You choose your music folder using the Android folder picker. StereoMuse reads the music files in that folder to display your library and play them. It reads embedded information such as the title, artist, album, and cover art when available. The music files and their metadata are processed on your device to organize and play your library.</p>
+
+      <h2>2. How information is used</h2>
+      <p>Information may be used to:</p>
+      <ul>
+        <li>Provide app features.</li>
+        <li>Save preferences and progress locally.</li>
+        <li>Show ads and measure their performance.</li>
+        <li>Prevent advertising fraud.</li>
+        <li>Diagnose technical issues.</li>
+        <li>Personalize ads where there is a valid legal basis to do so.</li>
+      </ul>
+
+      <h2>3. Advertising and third parties</h2>
+      <p><strong>Window Rider uses Google AdMob</strong> to display optional rewarded ads that let you continue a run. When this service is used, Google may receive and process device and ad interaction information, as described in section 1.</p>
+      <p><strong>The current version of StereoMuse does not display ads.</strong> The references to AdMob in this policy do not apply to StereoMuse. Other apps covered by this policy may include ads depending on the version.</p>
+      <p>Google handles this data under its own policies and the privacy choices available to you.</p>
+      <p>Learn more in the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google's explanation of how it uses data from apps that use its services</a>.</p>
+
+      <h2>4. Consent and privacy choices</h2>
+      <p>Where required by applicable law, apps that use advertising will request the necessary consent before the relevant processing takes place.</p>
+      <p>Users in the European Economic Area, the United Kingdom, and Switzerland may see consent choices through a consent management platform designed to meet applicable requirements.</p>
+      <p>Where applicable, you can review and change your advertising choices in the app's privacy settings.</p>
+      <p>Declining personalized ads does not necessarily mean that you will see no ads. Non-personalized or limited ads may still be shown where legally and technically permitted.</p>
+
+      <h2>5. Internet connection</h2>
+      <p>Some features can run locally without an internet connection.</p>
+      <p>When advertising services are integrated, they may need an internet connection to request ads, process privacy choices, or perform technical measurements.</p>
+
+      <h2>6. Local storage</h2>
+      <p>The apps may store settings, preferences, progress, scores, statistics, and other information needed for their features on your device.</p>
+      <p>Depending on how the operating system works, locally stored information can be removed by clearing app data or uninstalling the app.</p>
+      <p>This local storage is separate from any processing by advertising providers.</p>
+
+      <h2>7. Data retention and deletion</h2>
+      <p>Data stored only on your device remains there until removed using the available app or system controls.</p>
+      <p>Data processed by advertising providers is subject to their own retention and deletion policies.</p>
+      <p>For questions or requests about personal data, contact the developer at the email address below.</p>
+
+      <h2>8. Children's privacy</h2>
+      <p>The apps do not require users to provide personal information directly to access their main features.</p>
+      <p>When an app is directed at minors or may be used by them, its advertising services must be configured in line with applicable law and Google Play's policies on children and families.</p>
+
+      <h2>9. Device permissions</h2>
+      <p>The apps may request permissions needed for their features or integrated services.</p>
+      <p>Permissions vary by app and version. Permissions that require your approval are handled through Android's built-in controls.</p>
+      <p><strong>StereoMuse</strong> asks you to select your music library folder. It does not need broad access to all files on your device to read that folder.</p>
+
+      <h2>10. Security</h2>
+      <p>We aim to limit data processing to what is needed for the apps and their services.</p>
+      <p>Third-party providers are responsible for applying their own security measures to the information they receive.</p>
+      <p>No system can guarantee absolute security.</p>
+
+      <h2>11. Changes to this policy</h2>
+      <p>This Privacy Policy may be updated when new features or advertising providers are introduced, when data handling changes, or to meet new legal requirements.</p>
+      <p>The date of the latest update is shown at the top of this page.</p>
+
+      <h2>12. Contact</h2>
+      <p>App developer: <strong>anmeom8</strong>.</p>
+      <p>For questions about privacy, data processing, or exercising your rights, email <a href="mailto:anmeom8@gmail.com">anmeom8@gmail.com</a>.</p>
+    </section>
+
+    <footer id="footer-es" lang="es">
       Política de privacidad de Conceptum,
-      En Español, Rápido y Curioso,
-      Music Brain, Sombras y Window Rider.
+      Rápido y Curioso, Music Brain,
+      Sombras, Window Rider y StereoMuse.
+    </footer>
+    <footer id="footer-en" lang="en" hidden>
+      Privacy policy for Conceptum, Rápido y Curioso, Music Brain, Sombras, Window Rider, and StereoMuse.
     </footer>
   </main>
+  <script>
+    (() => {
+      const byId = (id) => document.getElementById(id);
+      const esButton = byId("lang-es");
+      const enButton = byId("lang-en");
+      const storageKey = "appsPrivacyLanguage";
+
+      function setLanguage(language) {
+        const english = language === "en";
+        document.documentElement.lang = english ? "en" : "es";
+        document.title = english ? "Privacy Policy | Apps" : "Política de Privacidad | Apps";
+        byId("policy-es").hidden = english;
+        byId("footer-es").hidden = english;
+        byId("policy-en").hidden = !english;
+        byId("footer-en").hidden = !english;
+        esButton.setAttribute("aria-pressed", String(!english));
+        enButton.setAttribute("aria-pressed", String(english));
+      }
+
+      function choose(language) {
+        setLanguage(language);
+        try { localStorage.setItem(storageKey, language); } catch {}
+      }
+
+      let saved;
+      try { saved = localStorage.getItem(storageKey); } catch {}
+      const browserWantsEnglish = /^en(?:-|$)/i.test(navigator.language || "");
+      setLanguage(saved === "es" || saved === "en" ? saved : (browserWantsEnglish ? "en" : "es"));
+      esButton.addEventListener("click", () => choose("es"));
+      enButton.addEventListener("click", () => choose("en"));
+      byId("language-switch").hidden = false;
+    })();
+  </script>
 </body>
 </html>
+
