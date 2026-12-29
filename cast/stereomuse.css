@@ -1,0 +1,17 @@
+/* Stereomuse en Google Cast (Styled Media Receiver) */
+.background {
+  background: #17141f center / cover no-repeat url(https://anmeom8.github.io/apps-privacy/cast/background.jpg);
+}
+.logo {
+  background-image: url(https://anmeom8.github.io/apps-privacy/cast/logo.png);
+}
+.splash {
+  background: #17141f center / cover no-repeat url(https://anmeom8.github.io/apps-privacy/cast/splash.jpg);
+}
+.progressBar {
+  background-color: rgb(240, 108, 155);
+}
+.watermark {
+  background-image: url(https://anmeom8.github.io/apps-privacy/cast/watermark.png);
+  background-size: 57px 57px;
+}
